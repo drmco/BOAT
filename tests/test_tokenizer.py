@@ -25,7 +25,7 @@ class TokenizerTests(unittest.TestCase):
 
     def test_empty_training_data_fails(self):
         with self.assertRaises(ValueError):
-            ByteBPETokenizer.train(["", "  "], vocab_size=260)
+            ByteBPETokenizer.train(["", ""], vocab_size=260)
 
 
 if __name__ == "__main__":
