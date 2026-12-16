@@ -57,6 +57,12 @@ boat/
 └── requirements.txt
 ```
 
+## Google Colab training
+
+Open [`notebooks/BOAT_Colab_Training.ipynb`](notebooks/BOAT_Colab_Training.ipynb) in GitHub and choose **Open in Colab** (or upload the notebook to Colab). Select a GPU runtime, upload one UTF-8 `.txt` coding corpus that you are permitted to use for model training, and record its source and license when prompted. The notebook trains from random initialization and exports `boat-training-output.zip` containing the checkpoint, tokenizer, and dataset provenance note.
+
+The notebook's first run is a conservative baseline (256-byte vocabulary, 256-token context, 2,000 steps). It is not sufficient evidence of strong coding ability. Do not upload confidential code or secrets. The notebook does not automatically resume an interrupted run, and the starter trainer does not yet implement distributed training or a token-based benchmark suite.
+
 ## Requirements
 
 - Python 3.10+
